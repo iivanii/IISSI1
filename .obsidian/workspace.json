@@ -1,0 +1,235 @@
+{
+  "main": {
+    "id": "4652b89ae3cce566",
+    "type": "split",
+    "children": [
+      {
+        "id": "b7903475f1873cd7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a3d598b073b0583e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Modelado Relacional/Clave candidata.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Clave candidata"
+            }
+          },
+          {
+            "id": "15366c8e7ad18386",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Álgebra Relacional/Operadores Relacionales.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Operadores Relacionales"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b33562b57193bbea",
+    "type": "split",
+    "children": [
+      {
+        "id": "7a4963f3589a654f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "59da00105e6252a3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "4d2f6f0f920fc350",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "843b882fb1e401c6",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "9dbaeef64362a1e6",
+    "type": "split",
+    "children": [
+      {
+        "id": "fceded6636e64b8e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7424eec7ad165618",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "T1/Características del software.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes de Características del software"
+            }
+          },
+          {
+            "id": "bc24567911c26c84",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "T1/Características del software.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes de Características del software"
+            }
+          },
+          {
+            "id": "3174e3b293cea1c3",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "a74a9e51830fd8fd",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "T1/Características del software.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de Características del software"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "15366c8e7ad18386",
+  "lastOpenFiles": [
+    "Modelado Relacional/Clave candidata.md",
+    "Modelado Relacional/Superclave.md",
+    "Normalización de modelos relacionales/Formas Normales.md",
+    "SQL/INSERT.md",
+    "SQL/Inicializar valores en las tablas.md",
+    "SQL/GROUP BY.md",
+    "SQL/DELETE.md",
+    "SQL/Crear relación.md",
+    "SQL/AUTO_INCREMENT.md",
+    "Normalización de modelos relacionales/Dependencias funcionales.md",
+    "Normalización de modelos relacionales/Anomalías de manipulación.md",
+    "Modelado Relacional/Relación.md",
+    "Modelado Relacional/Pasar a modelado relacional.md",
+    "Modelado Relacional/Inicialización de Valores.md",
+    "Modelado Relacional/Claves ajenas.md",
+    "Modelado Relacional/Clave primaria.md",
+    "Modelado Relacional/Clave alernativa.md",
+    "Modelado Conceptual/Diagrama de clases.md",
+    "Modelado Conceptual/Clase Entidad.md",
+    "Modelado Conceptual/Asociaciones entre entidades/Generalización - Especialización.md",
+    "Modelado Conceptual/Asociaciones entre entidades/Composición.md",
+    "Modelado Conceptual/Asociaciones entre entidades/Clasificación de herencias de instancias.md",
+    "Modelado Conceptual/Asociaciones entre entidades/Asociación simple.md",
+    "Modelado Conceptual/Asociaciones entre entidades/Agregación.md",
+    "Álgebra Relacional/Operadores Relacionales.md",
+    "Álgebra Relacional/Operadores Conjuntistas.md",
+    "Pasted image 20251212012027.png",
+    "Índice.base",
+    "Empleados.pdf",
+    "Álgebra Relacional",
+    "Pasted image 20251211195444.png",
+    "Pasted image 20251211195424.png",
+    "Pasted image 20251211194538.png",
+    "Pasted image 20251211194410.png",
+    "Pasted image 20251211194335.png",
+    "Pasted image 20251211194302.png",
+    "Pasted image 20251211194233.png",
+    "Pasted image 20251211194141.png",
+    "Pasted image 20251211193448.png",
+    "SQL",
+    "Normalización de modelos relacionales",
+    "Modelado Relacional",
+    "Modelado Conceptual/Asociaciones entre entidades",
+    "Modelado Conceptual",
+    "T1"
+  ]
+}
